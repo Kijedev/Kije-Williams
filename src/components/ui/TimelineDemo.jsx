@@ -64,12 +64,12 @@ export function TimelineDemo() {
             {[
               {
                 img: Pumpay,
-                title: "Pumpay",
-                link: "https://pumpay.co",
+                title: "PumpNow",
+                link: "https://pumpnow.co",
                 // github: "https://github.com/Kijedev/jeton",
                 details: "/pumpay",
                 live: true,
-                desc: "Pumpay is a Fuel Delivery Service that allows users to conveniently order fuel to be delivered directly to their location, providing a hassle-free and efficient fueling experience.",
+                desc: "Pumpnow is a Fuel Delivery Service that enables users to conveniently order fuel to be delivered directly to their location, providing a hassle-free and efficient fueling experience.",
               },
               {
                 img: Ekhostudios,

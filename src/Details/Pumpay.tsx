@@ -19,10 +19,39 @@ const Pumpay = () => {
   const responsibilities = [
     {
       description:
-        "Leading a team of Developers in building the mobile app for android and iOS devices",
+        "Led development of the Pumpnow mobile experience for customers and drivers on Android and iOS, including account access, profiles, and order history.",
     },
     {
-      description: "Developed the website.",
+      description:
+        "Built and maintained the Pumpnow website, presenting the service, its benefits, and the customer ordering experience.",
+    },
+    {
+      description:
+        "Developed the customer order journey for fuel selection, delivery location, scheduling, order status, and real-time delivery tracking.",
+    },
+    {
+      description:
+        "Implemented location-based delivery workflows with maps, driver availability, dispatch, assignment, and live driver location updates.",
+    },
+    {
+      description:
+        "Built operational dashboards for Pumpnow administrators and fuel stations to manage orders, customers, drivers, station activity, and inventory alerts.",
+    },
+    {
+      description:
+        "Worked on payments and financial operations, including Paystack checkout, customer and driver wallets, withdrawals, refunds, and driver payout reviews.",
+    },
+    {
+      description:
+        "Added real-time and browser push notifications for order updates, driver assignments, account events, and operational reviews.",
+    },
+    {
+      description:
+        "Improved driver app reliability and release readiness, including secure session handling, permission disclosures, and background location tracking.",
+    },
+    {
+      description:
+        "Created customer-facing Pumpnow business pamphlet content and visual direction, using the brand identity and service contact details.",
     },
   ];
 
@@ -59,9 +88,9 @@ const Pumpay = () => {
           viewport={{ once: true, amount: 0.3 }}
           className="mt-10 flex flex-col gap-5 ml-6 lg:ml-0"
         >
-          <h1 className="text-4xl lg:text-8xl font-bold text-white">Pumpay</h1>
+          <h1 className="text-4xl lg:text-8xl font-bold text-white">PumpNow</h1>
           <p className="text-neutral-500 text-lg max-w-6xl">
-            Pumpay is a Fuel Delivery Service that allows users to conveniently
+            Pumpnow is a Fuel Delivery Service that allows users to conveniently
             order fuel to be delivered directly to their location, providing a
             hassle-free and efficient fueling experience.
           </p>
