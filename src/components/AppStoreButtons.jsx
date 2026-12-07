@@ -1,3 +1,6 @@
+import PlaystoreIcon from "../Image/google-playstore.png"
+import AppleIcon from "../Image/apple-store.png"
+
 const storeLinks = {
   customer: {
     appStore: "https://apps.apple.com/ng/search?term=Pumpnow",
@@ -16,14 +19,14 @@ const stores = (links) => [
     name: "App Store",
     eyebrow: "Download on the",
     href: links.appStore,
-    logo: "/src/Image/apple-store.png",
+    logo: AppleIcon,
     alt: "Apple App Store logo",
   },
   {
     name: "Google Play",
     eyebrow: "GET IT ON",
     href: links.googlePlay,
-    logo: "/src/Image/google-playstore.png",
+    logo: PlaystoreIcon,
     alt: "Google Play logo",
   },
 ];
