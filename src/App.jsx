@@ -22,6 +22,8 @@ import Techsomame from "./Details/techsomame";
 import Echo from "./Details/Echo";
 import Positivus from "./Details/Positivus";
 import Grocerly from "./Details/Grocerly";
+import PumpnowCustomer from "./Details/PumpnowCustomer";
+import PumpnowDriver from "./Details/PumpnowDriver";
 import Spotify from "./Details/Spotify";
 import NotFound from "./components/NotFound";
 import ErrorBoundary from "./components/ErrorBoundary";
@@ -56,6 +58,8 @@ function App() {
             <Route path="/echo" element={<Echo />} />
             <Route path="/positivus" element={<Positivus />} />
             <Route path="/grocerly" element={<Grocerly />} />
+            <Route path="/pumpnow-customer" element={<PumpnowCustomer />} />
+            <Route path="/pumpnow-driver" element={<PumpnowDriver />} />
             <Route path="/spotify-wrapped" element={<Spotify />} />
           </Route>
 

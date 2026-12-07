@@ -20,6 +20,8 @@ import grocerly from "../../Image/grocerly1.png";
 import Spotify from "../../Image/spotify.jpeg";
 import Jeton from "../../Image/jeton.png";
 import Pumpay from "../../Image/pumpay.png";
+import PumpnowCustomer from "../../Image/pumpnow-customer.png";
+import PumpnowDriver from "../../Image/pumpnow-driver.png";
 import Ekhostudios from "../../Image/ekhostudios.png";
 
 const containerVariants = {
@@ -224,6 +226,18 @@ export function TimelineDemo() {
           <div className="grid lg:grid-cols-2 gap-6">
             {[
               {
+                img: PumpnowCustomer,
+                title: "Pumpnow Customer",
+                details: "/pumpnow-customer",
+                desc: "Built the customer app experience for account setup, fuel orders, delivery scheduling, secure payments, order history, and live driver tracking.",
+              },
+              {
+                img: PumpnowDriver,
+                title: "Pumpnow Driver",
+                details: "/pumpnow-driver",
+                desc: "Built the driver app experience for driver onboarding, delivery offers, online availability, order management, background location sharing, and earnings tracking.",
+              },
+              {
                 img: grocerly,
                 title: "Grocerly",
                 github: "https://github.com/Kijedev/Grocerly",
@@ -243,9 +257,9 @@ export function TimelineDemo() {
                 <img
                   src={item.img}
                   alt={item.title}
-                  width={200}
-                  height={200}
-                  className="rounded-xl hover:scale-105 transition-transform duration-500"
+                  width={300}
+                  height={300}
+                  className="rounded-xl"
                 />
                 <h1 className="text-white font-bold text-3xl mt-3">
                   {item.title}
@@ -254,14 +268,16 @@ export function TimelineDemo() {
 
                 {/* Buttons */}
                 <div className="flex gap-4 mt-4">
-                  <Link
-                    to={item.github}
-                    target="_blank"
-                    className="font-poppins flex items-center gap-2 cursor-pointer text-neutral-600 text-sm border border-white/10 px-4 py-2 rounded-md hover:bg-white/10 hover:text-white transition-colors duration-300"
-                  >
-                    Github
-                    <FaGithub />
-                  </Link>
+                  {item.github && (
+                    <Link
+                      to={item.github}
+                      target="_blank"
+                      className="font-poppins flex items-center gap-2 cursor-pointer text-neutral-600 text-sm border border-white/10 px-4 py-2 rounded-md hover:bg-white/10 hover:text-white transition-colors duration-300"
+                    >
+                      Github
+                      <FaGithub />
+                    </Link>
+                  )}
                   <Link
                     to={item.details}
                     className="font-poppins flex items-center gap-2 cursor-pointer text-neutral-600 text-sm border border-white/10 px-4 py-2 rounded-md hover:bg-white/10 hover:text-white transition-colors duration-300"
