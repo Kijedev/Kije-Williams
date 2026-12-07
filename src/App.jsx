@@ -3,7 +3,6 @@ import "./App.css";
 import "@fontsource/poppins";
 // components
 import Homepage from "./pages/Homepage";
-import ScrollToTop from "./components/ScrollToTop";
 // pages
 import About from "./pages/About";
 import Contact from "./pages/Contact";
@@ -35,7 +34,6 @@ function App() {
     <>
       <SmoothScroll>
         <CustomCursor />
-        <ScrollToTop />
       </SmoothScroll>
 
       <ErrorBoundary>

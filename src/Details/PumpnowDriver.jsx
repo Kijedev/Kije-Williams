@@ -1,6 +1,7 @@
 import BackBtn from "../components/BackBtn";
 import { motion } from "framer-motion";
 import Footer from "../components/Footer";
+import AppStoreButtons from "../components/AppStoreButtons";
 
 const PumpnowDriver = () => {
   const fadeInUp = {
@@ -55,6 +56,7 @@ const PumpnowDriver = () => {
             Stack: React Native, Expo, TypeScript, Expo Router, Google Maps,
             Firebase, push notifications, and background location services.
           </span>
+          <AppStoreButtons app="driver" />
         </motion.header>
 
         <section>

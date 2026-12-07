@@ -1,6 +1,7 @@
 import BackBtn from "../components/BackBtn";
 import { motion } from "framer-motion";
 import Footer from "../components/Footer";
+import AppStoreButtons from "../components/AppStoreButtons";
 
 const PumpnowCustomer = () => {
   const fadeInUp = {
@@ -54,6 +55,7 @@ const PumpnowCustomer = () => {
             Stack: React Native, Expo, TypeScript, Expo Router, React Query,
             Google Maps, Firebase, Paystack, and secure device storage.
           </span>
+          <AppStoreButtons app="customer" />
         </motion.header>
 
         <section>

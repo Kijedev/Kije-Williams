@@ -227,13 +227,13 @@ export function TimelineDemo() {
             {[
               {
                 img: PumpnowCustomer,
-                title: "Pumpnow Customer",
+                title: "PumpNow Customer",
                 details: "/pumpnow-customer",
                 desc: "Built the customer app experience for account setup, fuel orders, delivery scheduling, secure payments, order history, and live driver tracking.",
               },
               {
                 img: PumpnowDriver,
-                title: "Pumpnow Driver",
+                title: "PumpNow Driver",
                 details: "/pumpnow-driver",
                 desc: "Built the driver app experience for driver onboarding, delivery offers, online availability, order management, background location sharing, and earnings tracking.",
               },
@@ -261,10 +261,10 @@ export function TimelineDemo() {
                   height={300}
                   className="rounded-xl"
                 />
-                <h1 className="text-white font-bold text-3xl mt-3">
+                <h1 className="text-white font-bold text-3xl mt-3 font-poppins">
                   {item.title}
                 </h1>
-                <p className="text-sm mt-2 text-neutral-600">{item.desc}</p>
+                <p className="text-sm mt-2 text-neutral-600 font-poppins">{item.desc}</p>
 
                 {/* Buttons */}
                 <div className="flex gap-4 mt-4">
